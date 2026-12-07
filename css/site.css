@@ -1,3 +1,9 @@
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-sans-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-sans-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/instrument-sans-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/instrument-sans-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/instrument-sans-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Instrument Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/instrument-sans-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2190-2193,U+2212,U+2215}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/cormorant-garamond-latin-ext-300-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0218-021B,U+1E00-1EFF,U+20A0-20CF,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300;font-display:swap;src:url(/fonts/cormorant-garamond-latin-300-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2190-2193,U+2212,U+2215}
@@ -549,3 +555,33 @@ html{scroll-behavior:smooth}
 [data-theme="light"] .search input{background:#FFFFFF}
 [data-theme="light"] .drawer::backdrop{background:rgba(40,32,18,.35)}
 [data-theme="light"] .chip[aria-pressed="true"]{color:#FBF8F2}
+
+/* Typography: Instrument Sans display, system sans body, mono labels */
+:root{--serif:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+h1,h2,h3,.intro .mark,.stat b,.step b,.std-h,.w-t,.mnav nav a,.kpis b,.quote,.q,.standards h3,.mods b,.run b,.std-grid b,.fq summary,.path h3{font-weight:500}
+h1{font-size:clamp(46px,5.6vw,84px);letter-spacing:-.045em;line-height:1}
+h2,.std-h{font-size:clamp(36px,4vw,58px);letter-spacing:-.04em;line-height:1.02}
+h3,.w-t,.q,.standards h3,.mods b,.run b,.std-grid b,.fq summary,.kpis b,.stat b,.step b{letter-spacing:-.025em}
+em,.quote{font-style:normal}
+.logo{font-weight:600;letter-spacing:.22em;font-size:20px}
+footer .fl{font-weight:600;letter-spacing:.22em;font-size:17px}
+.intro .mark{letter-spacing:.1em}
+.eyebrow,.card .n,.sys-d,.pl,.count,.kpis span,.sys-body h4,.svc-kicker,.sys-rec,#drawerbody .sys-rec,.ln,.m-n,.q-n,.w-n,.std-n:not(:empty){font-family:var(--mono)}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.14em}
+.ln,.m-n,.q-n,.w-n,.mods li::before{font-family:var(--mono);font-size:12px}
+.std-n{font-family:var(--serif)}
+.card h3{font-size:24px}
+.stat b{font-size:36px}.step b{font-size:26px}
+.quote{font-size:clamp(28px,3vw,42px);letter-spacing:-.03em}
+.w-t{font-size:clamp(22px,2.2vw,32px)}
+.q{font-size:clamp(18px,1.6vw,22px)}
+.standards h3{font-size:22px}
+.svc h1{font-size:clamp(44px,5.2vw,78px)}
+.svc h2{font-size:clamp(34px,3.7vw,54px)}
+.lines h3,.cat h3,.cats h3,.path h3{font-size:24px}
+.sys h3,.mods2 h3{font-size:21px}
+#drawerbody .sys-title{font-size:clamp(32px,4.4vw,46px);letter-spacing:-.04em}
+.std-grid b,.mods b,.run b{font-size:19px}
+.kpis b{font-size:38px}
+.fq summary{font-size:19px}
+.mnav nav a{font-size:clamp(30px,8vw,44px);letter-spacing:-.03em}
