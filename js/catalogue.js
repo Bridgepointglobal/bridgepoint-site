@@ -33,10 +33,19 @@
     var s = ev.target.closest('.sys-more > summary');
     if (!s) return;
     ev.preventDefault();
-    last = s;
-    body.replaceChildren(s.parentNode.querySelector('.sys-body').cloneNode(true));
+    openFrom(s);
+  });
+  function openFrom(summary) {
+    last = summary;
+    body.replaceChildren(summary.parentNode.querySelector('.sys-body').cloneNode(true));
     dlg.showModal();
     dlg.scrollTop = 0;
+  }
+  var one = document.getElementById('showone');
+  if (one) one.addEventListener('click', function () {
+    var vis = cards.filter(function (c) { return !c.hidden; });
+    if (!vis.length) vis = cards;
+    openFrom(vis[Math.floor(Math.random() * vis.length)].querySelector('.sys-more > summary'));
   });
   document.getElementById('drawerx').addEventListener('click', function () { dlg.close(); });
   dlg.addEventListener('click', function (ev) { if (ev.target === dlg) dlg.close(); });
