@@ -714,3 +714,17 @@ section:not(.hero){min-height:auto}
 [data-theme="light"] .stats{background:#FFFFFF}
 [data-theme="light"] .drawer{background:#FFFFFF}
 .drawer{background:#111114}
+/* Catalogue cards: tinted header band */
+.sys{padding:0 0 18px!important;overflow:hidden}
+.sys-hd{background:#2A241A;border-bottom:1px solid rgba(212,176,106,.25);padding:20px 24px 16px;margin-bottom:16px}
+[data-theme="light"] .sys-hd{background:#EFE6D3;border-bottom-color:rgba(126,93,27,.22)}
+.sys-hd h3{margin:0!important}
+.sys-hd .sys-d{margin:0 0 8px!important}
+.sys>.sys-s,.sys>.sys-tags,.sys>.sys-more{padding-left:24px;padding-right:24px}
+/* FAQ: each question is its own card */
+.faq-list{gap:16px!important;border-top:0!important}
+.faq-rest{margin-top:16px!important}
+.qa{background:var(--card);border:1px solid var(--card-line)!important;border-radius:16px;padding:24px 26px!important;box-shadow:0 1px 2px rgba(0,0,0,.25),0 18px 40px -22px rgba(0,0,0,.7)}
+[data-theme="light"] .qa{box-shadow:0 1px 2px rgba(60,45,20,.08),0 16px 36px -20px rgba(60,45,20,.3)}
+.qa .q{margin-top:0}
+.qa .a{margin-bottom:0}
