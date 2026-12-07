@@ -728,3 +728,15 @@ section:not(.hero){min-height:auto}
 [data-theme="light"] .qa{box-shadow:0 1px 2px rgba(60,45,20,.08),0 16px 36px -20px rgba(60,45,20,.3)}
 .qa .q{margin-top:0}
 .qa .a{margin-bottom:0}
+/* Stronger card edges, rounded corners everywhere */
+:root:not([data-theme="light"]){--card-line:rgba(255,255,255,.22)}
+[data-theme="light"]{--card-line:rgba(23,22,26,.18)}
+.sys,.cat-g,.std-grid li,.path,.mods2>li,.lines li,.cats li>a,.cats li>div,.strip,.sys-cta,.standards li,.steps-cards .step,.card,.qa,.stats{border-width:1.5px!important;border-style:solid!important;border-radius:22px!important}
+.card img{border-radius:14px}
+.sys-caps li,.search input,.dd-m,.dd-m a{border-radius:14px!important}
+.drawer{border-radius:24px 0 0 24px;border-left:1.5px solid var(--card-line)}
+@media (max-width:700px){.drawer{border-radius:0}}
+.strip-go{border-radius:0 20px 20px 0}
+@media (max-width:1000px){.strip-go{border-radius:0 0 20px 20px}}
+#drawerbody .sys-head{border-top-left-radius:24px}
+[data-theme="light"]{--card-line:rgba(90,66,25,.32)}
