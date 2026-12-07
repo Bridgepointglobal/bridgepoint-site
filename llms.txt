@@ -3,7 +3,7 @@
 > A doctor-founded company bringing AI to business and healthcare, and building the people who lead it. Founded by Dr Suzanne O'Connell, a doctor and engineer. Registered in Chișinău, Moldova, and working worldwide, including the USA, Europe, the Nordics and the Gulf.
 
 ## What we do
-- AI for business: AI strategy, agents, automation, websites and apps for companies of every kind.
+- AI for business: AI opportunity audits, hands-on AI training for teams (Claude, Claude Code, n8n, Make, Zapier), AI automation builds across marketing, sales, support, research, HR, finance and clinics, and custom AI software (dashboards, internal tools, AI web apps, API integrations). For small businesses, clinics and health tech. Details: https://bridgepointventures.global/ai-for-business/
 - HealthTech: clinically grounded technology and advice for founders, clinics and health organisations. Includes HealthTech advisory, barimetriq (AI-embedded software for obesity management) and the Bariatric Health Academy.
 - Brand building: BOOKED.MD helps experts who are the best-kept secret get on the right stages and become well known. The Reinvention Room supports women starting their next chapter.
 - Dr Suzanne (drsuzanne.md): keynotes, training and commentary on AI in business and healthcare.
@@ -22,6 +22,7 @@ Secure by design, GDPR compliant, EU AI Act transparency, human-led and clinical
 
 ## Key pages
 - [Home](https://bridgepointventures.global/)
+- [AI for business](https://bridgepointventures.global/ai-for-business/)
 - [Privacy](https://bridgepointventures.global/privacy/)
 - [AI use](https://bridgepointventures.global/ai-use/)
 - [Terms](https://bridgepointventures.global/terms/)
