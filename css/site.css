@@ -663,3 +663,11 @@ button.btn{font:inherit;font-size:13px;font-weight:600;cursor:pointer;background
 .sys-steps li{position:relative;padding:10px 0 10px 34px;font-size:15px;line-height:1.55;color:var(--soft-80);border-bottom:1px solid var(--hair);counter-increment:st}
 .sys-steps li::before{content:counter(st);position:absolute;left:0;top:10px;width:22px;height:22px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}
 .sys-tools{font-size:14.5px!important;color:var(--soft)!important}
+/* Drawer header band */
+.sys-more .sys-head{display:none}
+#drawerbody{padding-top:0}
+#drawerbody .sys-head{margin:0 -40px 8px;padding:56px 40px 30px;background:#1A1712;border-bottom:1px solid rgba(212,176,106,.28)}
+#drawerbody .sys-head .sys-lead{border-bottom:0;padding-bottom:0;margin:0;color:var(--soft-80)}
+[data-theme="light"] #drawerbody .sys-head{background:#EFE6D3;border-bottom-color:rgba(126,93,27,.25)}
+.drawer-x{position:absolute;top:16px;right:16px;float:none;margin:0}
+@media (max-width:700px){#drawerbody .sys-head{margin:0 -22px 8px;padding:64px 22px 24px}}
