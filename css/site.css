@@ -739,3 +739,27 @@ section:not(.hero){min-height:auto}
 #drawerbody .sys-head{background:var(--band);border-bottom:1px solid var(--card-line);border-top-left-radius:var(--r-panel)}
 @media (max-width:700px){.drawer{border-radius:0}#drawerbody .sys-head{border-radius:0}}
 .drawer::backdrop{background:rgba(11,11,12,.55)}
+/* One call to action: filled copper "Book a call" in the header */
+.pill.pill-cta{background:var(--gold);border-color:var(--gold);color:var(--on-copper);font-weight:600}
+.pill.pill-cta:hover{opacity:.88;background:var(--gold);color:var(--on-copper)}
+/* Split section heads: headline left, short paragraph right */
+.split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:end;margin-bottom:8px}
+.split-l h1,.split-l h2{margin-bottom:0;max-width:14ch}
+.split-r .svc-lede{margin-top:0;max-width:44ch;font-size:17px;line-height:1.6}
+.split-r .ctas{margin-top:24px}
+.split-r .svc-kicker{margin-top:18px}
+.svc-end .split{text-align:left}
+@media (max-width:900px){.split{grid-template-columns:1fr;gap:20px}.split-l h1,.split-l h2{max-width:none}}
+/* Mobile: filters and sub-menu scroll sideways instead of filling the screen */
+@media (max-width:700px){
+ .chips{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;margin-right:-20px;padding-right:20px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);scrollbar-width:none}
+ .chips::-webkit-scrollbar{display:none}
+ .chip{flex:0 0 auto;scroll-snap-align:start}
+ .subnav{overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+ .subnav::-webkit-scrollbar{display:none}
+ .subnav a{flex:0 0 auto}
+}
+.svc-end{align-items:stretch}.svc-end .split{width:100%}
+@media (max-width:900px){.pill.pill-cta{white-space:nowrap;padding:10px 16px;font-size:13px}}
+@media (max-width:420px){.svc-page .logo{letter-spacing:.14em;font-size:17px}}
+@media (max-width:900px){.stats .stat{border-top:0;padding-top:0}}
