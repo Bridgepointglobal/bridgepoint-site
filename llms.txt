@@ -11,7 +11,7 @@
 - Dr Suzanne (drsuzanne.md): keynotes, training and commentary on AI in business and healthcare.
 
 ## Founder
-Dr Suzanne O'Connell. Engineering (BA BAI) and Medicine (BA MB BCh BAO), Trinity College Dublin. Registered medical practitioner, Irish Medical Council. Former CEO of an international health organisation (ORM, 2012 to 2024). Former Honorary Consul of Ireland in Moldova. AI in Practice, TU Delft, 2026. Spirit of Ireland Award 2004. Pio Manzù Gold Medal 2007. Has spoken at Tech Arena (Stockholm), Vitalis (Gothenburg), Smart City Lab (Milan), Startup Moldova Summit (Chișinău), RubikHub HealthTech (Iași) and InnoMedCatalyst (Piatra Neamț).
+Dr Suzanne O'Connell. Engineering (BA BAI) and Medicine (BA MB BCh BAO), Trinity College Dublin. Registered medical practitioner, Irish Medical Council. Former CEO of an international medical organisation (ORM, 2012 to 2024). Former Honorary Consul of Ireland in Moldova. AI in Practice, TU Delft, 2026. Spirit of Ireland Award 2004. Pio Manzù Gold Medal 2007. Has spoken at Tech Arena (Stockholm), Vitalis (Gothenburg), Smart City Lab (Milan), Startup Moldova Summit (Chișinău), RubikHub HealthTech (Iași) and InnoMedCatalyst (Piatra Neamț).
 
 ## Standards
 Secure by design, GDPR compliant, EU AI Act transparency, human-led and clinically grounded.
