@@ -768,3 +768,34 @@ section:not(.hero){min-height:auto}
 .sys-works span{border:1px solid var(--card-line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--soft);background:var(--card)}
 .sys-check{border-left:2px solid var(--gold);padding:2px 0 2px 14px;color:var(--soft);margin:0;border-radius:0}
 .sys-caps li span{display:none}
+/* Collapsible: Who we work with */
+details.who-row{display:block;padding:0;gap:0}
+details.who-row::before{pointer-events:none}
+.who-row>summary{display:grid;grid-template-columns:56px minmax(0,1fr) 40px;align-items:center;gap:24px;padding:26px 0;cursor:pointer;list-style:none;position:relative}
+.who-row>summary::-webkit-details-marker{display:none}
+.who-row>summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:12px}
+.who-row .w-a{font-size:22px;line-height:1;transition:transform .4s var(--ease),background .4s var(--ease),color .4s var(--ease)}
+.who-row[open] .w-a{transform:rotate(45deg);background:var(--gold);color:var(--on-copper)}
+.who-row:hover .w-a{transform:none}
+.who-row[open]:hover .w-a{transform:rotate(45deg)}
+.who-row[open] .w-t{color:var(--gold)}
+.w-body{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 0 28px 80px;position:relative}
+.w-body .w-d{margin:0;max-width:56ch;font-size:16px;color:var(--soft-80)}
+.w-cta{flex:0 0 auto}
+@media (max-width:900px){
+ .who-row>summary{grid-template-columns:36px minmax(0,1fr) 40px;gap:12px;padding:20px 0}
+ .w-body{flex-direction:column;align-items:flex-start;gap:16px;padding:0 0 24px 48px}
+ .who-row .w-t{font-size:24px}
+}
+/* Collapsible: Our standard */
+.standards li{position:relative!important;top:auto!important;min-height:0!important;margin-bottom:0}
+.standards li>details>summary{display:flex;align-items:center;gap:16px;cursor:pointer;list-style:none}
+.standards li>details>summary::-webkit-details-marker{display:none}
+.standards li>details>summary h3{margin:0;flex:1}
+.standards li>details>summary .std-ico{margin:0;flex:0 0 auto}
+.standards li>details>p{margin:16px 0 0}
+.std-plus{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:1px solid var(--card-line);display:grid;place-items:center;color:var(--gold);font-size:20px;line-height:1;transition:transform .4s var(--ease)}
+.standards li>details[open] .std-plus{transform:rotate(45deg)}
+.standards li>details>summary:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:10px}
+@media (max-width:900px){.standards li{padding:20px 20px!important;margin-bottom:12px}}
+@media (min-width:901px){.standards li{padding:28px 28px!important}}
