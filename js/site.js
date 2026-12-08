@@ -118,7 +118,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && body.classList.contains('menu-open')) setMenu(false); });
   }
 
-  // Collapsible panels (founder credentials, who we work with)
+  // Collapsible sections: each list folds under its heading
   document.querySelectorAll('.more-btn').forEach(function (mb) {
     var mp = document.getElementById(mb.getAttribute('aria-controls'));
     if (!mp) return;
@@ -126,6 +126,9 @@
       var open = mb.getAttribute('aria-expanded') !== 'true';
       mb.setAttribute('aria-expanded', open ? 'true' : 'false');
       mp.classList.toggle('open', open);
+      clearTimeout(mp._t);
+      if (open) { mp._t = setTimeout(function () { mp.classList.add('shown'); }, reduce ? 0 : 800); }
+      else { mp.classList.remove('shown'); }
       mb.querySelector('.more-label').textContent = open ? mb.dataset.open : mb.dataset.closed;
     });
   });
