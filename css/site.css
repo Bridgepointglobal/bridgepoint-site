@@ -763,3 +763,8 @@ section:not(.hero){min-height:auto}
 @media (max-width:900px){.pill.pill-cta{white-space:nowrap;padding:10px 16px;font-size:13px}}
 @media (max-width:420px){.svc-page .logo{letter-spacing:.14em;font-size:17px}}
 @media (max-width:900px){.stats .stat{border-top:0;padding-top:0}}
+/* Drawer: client-side view, no build tools */
+.sys-works{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.sys-works span{border:1px solid var(--card-line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--soft);background:var(--card)}
+.sys-check{border-left:2px solid var(--gold);padding:2px 0 2px 14px;color:var(--soft);margin:0;border-radius:0}
+.sys-caps li span{display:none}

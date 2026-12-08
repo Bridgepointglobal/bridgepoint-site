@@ -23,7 +23,7 @@ Secure by design, GDPR compliant, EU AI Act transparency, human-led and clinical
 ## Key pages
 - [Home](https://bridgepointventures.global/)
 - [AI for business](https://bridgepointventures.global/ai-for-business/)
-- [AI automation catalogue: 51 systems across 8 departments](https://bridgepointventures.global/ai-for-business/automation/)
+- [AI automation catalogue: 54 systems across 9 departments, for any small business plus health care](https://bridgepointventures.global/ai-for-business/automation/)
 - [Custom AI software](https://bridgepointventures.global/ai-for-business/custom-software/)
 - [AI training for teams](https://bridgepointventures.global/ai-for-business/training/)
 - [Privacy](https://bridgepointventures.global/privacy/)
