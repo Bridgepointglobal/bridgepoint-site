@@ -200,9 +200,9 @@ footer .fr{display:flex;flex-direction:column;align-items:flex-end;gap:18px}
 .more-btn:hover,.more-btn[aria-expanded="true"]{color:var(--gold);border-color:var(--gold)}
 .more-ico{display:inline-block;margin-left:6px;transition:transform .5s var(--ease)}
 .more-btn[aria-expanded="true"] .more-ico{transform:rotate(45deg)}
-.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .8s var(--ease)}
+.more{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:0fr;transition:grid-template-rows .8s var(--ease)}
 .more.open{grid-template-rows:1fr}
-.more-inner{overflow:hidden;min-height:0}
+.more-inner{overflow:hidden;min-height:0;min-width:0}
 .more .creds{margin-top:48px;max-width:860px}
 .more:not(.open) .creds li{opacity:0;transform:translateY(12px)}
 .more.open .creds li{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -1182,3 +1182,12 @@ details.who-row::before{pointer-events:none}
 .creds-more .creds{border-top:0}
 .creds-more .creds li:last-child{border-bottom:0}
 @media (max-width:900px){.approach .lede{max-width:24ch}}
+
+/* Home: each section folds under its heading (Dec 2026) */
+.sec-btn{display:inline-flex;align-items:center;min-height:44px;margin-top:28px;color:var(--gold);border-color:rgba(217,146,95,.45)}
+.more:not(.open)>.more-inner{visibility:hidden;transition:visibility 0s linear .8s}
+.more.open>.more-inner{visibility:visible}
+.more.shown>.more-inner{overflow:visible}
+#stepsMore>.more-inner>.steps,#stdMore>.more-inner>.standards{margin-top:32px}
+.founder .more .creds{margin-top:32px}
+@media (prefers-reduced-motion:reduce){.more:not(.open)>.more-inner{transition:none}}
