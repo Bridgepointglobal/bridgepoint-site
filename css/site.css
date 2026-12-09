@@ -1191,3 +1191,15 @@ details.who-row::before{pointer-events:none}
 #stepsMore>.more-inner>.steps,#stdMore>.more-inner>.standards{margin-top:32px}
 .founder .more .creds{margin-top:32px}
 @media (prefers-reduced-motion:reduce){.more:not(.open)>.more-inner{transition:none}}
+
+/* Client-first home (9 Dec 2026): promises strip, ventures strip */
+.stats.promises b{font-size:30px;line-height:1.05}
+.stats.promises span{white-space:normal}
+@media (max-width:900px){.stats.promises b{font-size:19px}.stats.promises span{font-size:12px}}
+.vstrip{margin:56px var(--pad) 0 0;padding-top:28px;border-top:1px solid var(--hair)}
+.vstrip ul{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px}
+.vstrip li{display:flex;flex-direction:column;gap:6px}
+.vstrip b{font-family:var(--serif);font-weight:500;font-size:19px;color:var(--soft)}
+.vstrip span{font-size:14px;line-height:1.55;color:var(--soft-80)}
+@media (max-width:900px){.vstrip ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.vstrip{margin-right:20px}.vstrip ul{grid-template-columns:minmax(0,1fr)}}
