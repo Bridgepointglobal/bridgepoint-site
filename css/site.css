@@ -1203,3 +1203,18 @@ details.who-row::before{pointer-events:none}
 .vstrip span{font-size:14px;line-height:1.55;color:var(--soft-80)}
 @media (max-width:900px){.vstrip ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.vstrip{margin-right:20px}.vstrip ul{grid-template-columns:minmax(0,1fr)}}
+
+/* Example solutions (9 Dec 2026): each card is swappable for an approved client story */
+.examples{padding:120px var(--pad) 60px}
+.ex-head{max-width:760px}
+.ex-note{margin:14px 0 0;font-size:14px;line-height:1.6;color:var(--soft-80);border-left:2px solid var(--gold);padding-left:12px;max-width:620px}
+.ex-grid{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ex-card{display:flex;flex-direction:column;gap:12px;padding:26px 24px;border:1px solid var(--hair);border-radius:20px;background:var(--ink-2)}
+.ex-badge{align-self:flex-start;margin:0;font-size:12px;font-weight:600;letter-spacing:.04em;padding:4px 12px;border-radius:99px;border:1px solid var(--gold);color:var(--gold)}
+.ex-k{margin:6px 0 0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft-80)}
+.ex-card h3{margin:0;font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.15;color:var(--soft)}
+.ex-card dl{margin:6px 0 0;display:flex;flex-direction:column;gap:4px}
+.ex-card dt{margin-top:10px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.ex-card dd{margin:0;font-size:15px;line-height:1.6;color:var(--soft-80)}
+.ex-cta{margin-top:auto;align-self:flex-start}
+@media (max-width:1000px){.ex-grid{grid-template-columns:minmax(0,1fr)}.examples{padding:90px 20px 40px}}
