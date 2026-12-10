@@ -1203,3 +1203,6 @@ details.who-row::before{pointer-events:none}
 .vstrip span{font-size:14px;line-height:1.55;color:var(--soft-80)}
 @media (max-width:900px){.vstrip ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.vstrip{margin-right:20px}.vstrip ul{grid-template-columns:minmax(0,1fr)}}
+/* Visuals open by default (10 Dec): spacing the fold wrappers used to give */
+.who>.who-list{margin-top:44px}
+.approach>.steps,.proof-row>.standards{margin-top:32px}
