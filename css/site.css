@@ -1184,23 +1184,10 @@ details.who-row::before{pointer-events:none}
 @media (max-width:900px){.vstrip ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.vstrip{margin-right:20px}.vstrip ul{grid-template-columns:minmax(0,1fr)}}
 
-/* Release 1, Dec 2026: hero cable draw, open sections */
-.hero-frame{position:absolute;top:50%;left:72%;width:max(100vw,177.78vh);height:max(100vh,56.25vw);transform:translate(-72%,-50%) scale(1.06);transition:transform 9s linear}
-.plate.on .hero-frame{transform:translate(-72%,-50%) scale(1)}
-.plate .hero-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:none;transition:filter 1.6s var(--ease)}
-.cables{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity 1.4s var(--ease);filter:drop-shadow(0 0 3px rgba(217,146,95,.55))}
-.cables path{fill:none;stroke:var(--gold);stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1}
-.cables .c{stroke-width:1.2;opacity:.9;transition:stroke-dashoffset 1.1s var(--ease) calc(.45s + var(--i,0) * 28ms)}
-.cables .deck{stroke-width:2;transition:stroke-dashoffset 1.2s var(--ease)}
-.go .cables path{stroke-dashoffset:0}
-.drawing .hero-frame video{filter:brightness(.35) saturate(.6)}
-.live .cables{opacity:0}
-.static-hero .cables{display:none}
-@media (prefers-reduced-motion:reduce){.cables{display:none}.hero-frame,.plate.on .hero-frame{transition:none;transform:translate(-72%,-50%)}.plate .hero-frame video{filter:none!important;transition:none}}
+/* Release 1, Dec 2026: open sections */
 .steps-cards .step{padding:24px 24px}
 .steps-cards .step>span{display:block}
 .standards li>.std-ico{margin:0 0 18px}
 .standards li>h3{margin:0 0 10px}
 .standards li>p{margin:0}
 .standards li>p a{color:var(--gold)}
-@media (min-width:901px){.hero h1{max-width:13ch}}

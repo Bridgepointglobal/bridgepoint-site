@@ -9,26 +9,12 @@
     return CAL + '?a1=' + encodeURIComponent('Topic: ' + topic);
   }
 
-  // Hero: gold cables draw over the still, then the film takes over
+  // Hero video: plays straight away when motion is welcome
   var v = document.getElementById('heroVideo');
-  var cables = [].slice.call(document.querySelectorAll('.cables .c'));
-  cables.forEach(function (c) { c.style.setProperty('--i', c.getAttribute('data-i')); });
-  if (v && !reduce) {
-    var maxI = cables.reduce(function (m, c) { return Math.max(m, +c.getAttribute('data-i') || 0); }, 0);
-    var drawEnd = 450 + maxI * 28 + 1100;
-    body.classList.add('drawing');
-    requestAnimationFrame(function () { requestAnimationFrame(function () { body.classList.add('go'); }); });
-    setTimeout(function () { body.classList.remove('drawing'); }, drawEnd - 300);
-    if (!saveData) {
-      setTimeout(function () {
-        v.preload = 'auto';
-        v.addEventListener('playing', function once() { v.removeEventListener('playing', once); body.classList.add('live'); });
-        var p = v.play && v.play();
-        if (p && p.catch) p.catch(function () {});
-      }, drawEnd + 400);
-    }
-  } else {
-    body.classList.add('static-hero');
+  if (v && !reduce && !saveData) {
+    v.setAttribute('autoplay', '');
+    var p = v.play && v.play();
+    if (p && p.catch) p.catch(function () {});
   }
   setTimeout(function () { body.classList.add('ready'); }, reduce ? 0 : 200);
 
