@@ -9,15 +9,27 @@
     return CAL + '?a1=' + encodeURIComponent('Topic: ' + topic);
   }
 
-  // Hero video: only play when motion is welcome
+  // Hero: gold cables draw over the still, then the film takes over
   var v = document.getElementById('heroVideo');
-  if (v && !reduce && !saveData) {
-    v.setAttribute('autoplay', '');
-    var p = v.play && v.play();
-    if (p && p.catch) p.catch(function () {});
+  var cables = [].slice.call(document.querySelectorAll('.cables .c'));
+  cables.forEach(function (c) { c.style.setProperty('--i', c.getAttribute('data-i')); });
+  if (v && !reduce) {
+    var maxI = cables.reduce(function (m, c) { return Math.max(m, +c.getAttribute('data-i') || 0); }, 0);
+    var drawEnd = 450 + maxI * 28 + 1100;
+    body.classList.add('drawing');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { body.classList.add('go'); }); });
+    setTimeout(function () { body.classList.remove('drawing'); }, drawEnd - 300);
+    if (!saveData) {
+      setTimeout(function () {
+        v.preload = 'auto';
+        v.addEventListener('playing', function once() { v.removeEventListener('playing', once); body.classList.add('live'); });
+        var p = v.play && v.play();
+        if (p && p.catch) p.catch(function () {});
+      }, drawEnd + 400);
+    }
+  } else {
+    body.classList.add('static-hero');
   }
-
-  // Intro wordmark
   setTimeout(function () { body.classList.add('ready'); }, reduce ? 0 : 200);
 
   // Count-up
@@ -40,7 +52,7 @@
   // Scenes: crossfade the backdrop and reveal content
   var scenes = [].slice.call(document.querySelectorAll('[data-scene]'));
   var plates = [].slice.call(document.querySelectorAll('.plate'));
-  var heroDelay = reduce ? 0 : 2300;
+  var heroDelay = reduce ? 0 : 150;
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {

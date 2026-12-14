@@ -2,7 +2,7 @@
   'use strict';
   var d = document.documentElement, saved = null;
   try { saved = localStorage.getItem('theme'); } catch (e) {}
-  var t = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  var t = saved === 'light' ? 'light' : 'dark';
   d.setAttribute('data-theme', t);
   document.addEventListener('DOMContentLoaded', function () {
     var btns = [].slice.call(document.querySelectorAll('.theme-btn'));
